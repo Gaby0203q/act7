@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Responsivo Colorido</title>
+    <style>
+        /* Estilos base */
+        body {
+            font-family:'Times New Roman', Times, serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #020748; /* Naranja vibrante */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Contenedor principal con Flexbox */
+        .container {
+            display: flex;
+            flex: 1;
+            flex-wrap: wrap; /* Permite que los elementos bajen de línea */
+        }
+
+        /* Secciones con colores diversos */
+        .barramenu {
+            background-color: #640303; /* Verde lima */
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+        }
+
+        .principal {
+            background-color: #0a344c; /* Azul intenso */
+            color: white;
+            flex: 3;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        .infoextra {
+            background-color: #094d1d; /* Magenta */
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #020748;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Media Query para pantallas pequeñas */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column; /* Apila los divs verticalmente */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Sitio Web Responsivo</h1>
+    </header>
+
+    <div class="container">
+        <div class="barramenu">
+            <h3>Menú</h3>
+             <img src="post3.png">
+        </div>
+        
+        <div class="principal">
+            <h2>Contenido Principal</h2>
+            <p>Yo soy el área azul. En pantallas grandes soy ancho, en móviles me estiro.</p>
+            <img src="descarga.jpg">
+        </div>
+
+        <div class="infoextra">
+            <h3>Info Extra</h3>
+            <p>Un toque de magenta para variar.</p>
+             <img src="post3invertido.png">
+        </div>
+    </div>
+
+    <footer>
+        <p>Fernanda Rodriguez y Abdy Zapata&copy; 2026</p>
+        <p>Universidad República de México</p>
+        <p>Licenciatura en Diseño Gráfico</p>
+        <p>Octavo cuatrimestre</p>
+    </footer>
+
+</body>
+</html>
